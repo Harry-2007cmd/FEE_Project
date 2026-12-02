@@ -1,0 +1,13 @@
+.load-screen { min-height:100vh; display:grid; place-items:center; padding:32px 20px; background:var(--cream); color:var(--ink); font-family:var(--body); }
+.loader-card { width:min(640px,100%); background:rgba(255,255,255,.28); border:1px solid var(--line); border-radius:28px; padding:52px 40px 40px; text-align:center; }
+.loader-card .brand { display:inline-flex; align-items:center; gap:10px; font:700 30px var(--display); letter-spacing:-.06em; }
+.loader-card .brand-mark { width:42px; height:42px; border-radius:14px; display:grid; place-items:center; background:var(--sun); color:var(--ink); font-size:24px; }
+.loader-card .brand span { color:var(--coral); }
+.load-eyebrow { margin:42px 0 16px; color:var(--coral); letter-spacing:.22em; text-transform:uppercase; font-size:11px; font-weight:700; }
+.loader-card h1 { margin:0; font-family:var(--display); font-size:clamp(2.8rem,5vw,5rem); line-height:.96; letter-spacing:-.08em; }
+.loader-tagline { margin:22px auto 0; max-width:500px; color:var(--stone); font-size:1.08rem; line-height:1.7; }
+.loader-wrap { margin-top:34px; display:flex; align-items:center; justify-content:center; gap:16px; }
+.loader-bar { width:min(210px,45%); height:8px; border-radius:999px; background:rgba(41,40,37,.2); overflow:hidden; }
+.loader-bar i { display:block; width:42%; height:100%; border-radius:inherit; background:var(--sun); animation:load 1.15s ease-in-out infinite; }
+@keyframes load { 0%{transform:translateX(-110%)} 100%{transform:translateX(260%)} }
+@media(max-width:560px){.loader-card{padding:40px 24px 30px}}
