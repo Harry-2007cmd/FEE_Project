@@ -2,7 +2,7 @@
 
 A warm, editorial wellness and coaching website. Browse coaches, try short courses, use simple health tools and keep a personal profile.
 
-This branch (`React`) is the **React port** of the original vanilla HTML/CSS/JS site. The goal is parity with the original: same behaviour, layout, copy, storage keys and theming. The untouched originals are kept in [`public/legacy/`](public/legacy) for reference (served at `/legacy/...`), and the original site is live at <https://fee-project-mu.vercel.app/>.
+This branch (`Main`) is the **React port** of the original vanilla HTML/CSS/JS site. The goal is parity with the original: same behaviour, layout, copy, storage keys and theming. The untouched originals are kept in [`public/legacy/`](public/legacy) for reference (served at `/legacy/...`), and the original site is live at <https://fee-project-mu.vercel.app/>.
 
 > **This is a frontend-only project.** There is no backend, database or real authentication. Everything that looks like data (coaches, courses, workout history, schedule) is **mock data** in the JavaScript files, and accounts, sign-in and email verification are **simulated in the browser** with `localStorage` (see [Authentication](#authentication-mock)).
 
